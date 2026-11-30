@@ -28,8 +28,10 @@
     <!-- Stars are ADDED on top of the navy background (additive blending) -->
     <a-sky material="shader: flat; src: #stars; transparent: true; blending: additive"></a-sky>
 
-    <a-light type="ambient" color="#ffffff" intensity="0.55"></a-light>
+    <a-light type="ambient" color="#ffffff" intensity="0.85"></a-light>
     <a-light type="point" color="#fff" intensity="0.9" position="0 0 0"></a-light>
+    <!-- extra light from above so the tops of the planets (what the camera sees) are lit -->
+    <a-light type="directional" color="#ffffff" intensity="0.45" position="0 1 0.4"></a-light>
 
     <!-- Camera looks down on the system (WASD to move, drag to look). -->
     <a-camera position="32 38 24" rotation="-58 0 0" wasd-controls="acceleration: 80"></a-camera>
