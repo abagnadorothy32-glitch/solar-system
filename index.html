@@ -25,24 +25,20 @@
       <img id="neptune" src="texture/2k_neptune.jpg">
     </a-assets>
 
-    <!-- Stars are ADDED on top of the navy background (additive blending) -->
+    <!-- Stars  -->
     <a-sky material="shader: flat; src: #stars; transparent: true; blending: additive"></a-sky>
 
     <a-light type="ambient" color="#ffffff" intensity="0.85"></a-light>
     <a-light type="point" color="#fff" intensity="0.9" position="0 0 0"></a-light>
-    <!-- extra light from above so the tops of the planets (what the camera sees) are lit -->
+    <!-- Some extra lights I added to enhance visibility -->
     <a-light type="directional" color="#ffffff" intensity="0.45" position="0 1 0.4"></a-light>
 
-    <!-- Camera looks down on the system (WASD to move, drag to look). -->
+    <!-- Camera  -->
     <a-camera position="32 38 24" rotation="-58 0 0" wasd-controls="acceleration: 80"></a-camera>
 
-    <!-- BIG SUN on the left, like Figure 1 -->
+    <!-- BIG SUN -->
     <a-sphere segments-width="48" segments-height="32" radius="7" position="0 0 0" material="shader: flat; src: #sun"
               animation="property: rotation; to: 0 360 0; loop: true; easing: linear; dur: 80000"></a-sphere>
-
-    <!-- Each planet sits in an orbit entity centred on the Sun.
-         from: 0 A 0 = starting angle (all start on the right side, as in Figure 1);
-         dur = revolution time (bigger = slower). -->
 
     <!-- MERCURY -->
     <a-entity animation="property: rotation; from: 0 -15 0; to: 0 345 0; loop: true; easing: linear; dur: 8000">
@@ -100,7 +96,7 @@
     </a-entity>
     <a-ring rotation="-90 0 0" radius-inner="47.91" radius-outer="48.09" segments-theta="180" color="#b8c6ff" opacity="0.5" material="side: double"></a-ring>
 
-    <!-- PLUTO (no texture file in the zip, plain colour) -->
+    <!-- PLUTO  -->
     <a-entity animation="property: rotation; from: 0 -6 0; to: 0 354 0; loop: true; easing: linear; dur: 170000">
       <a-sphere segments-width="48" segments-height="32" color="#e0a982" radius="0.7" position="52.5 0 0" animation__spin="property: rotation; to: 0 360 0; loop: true; easing: linear; dur: 8000"></a-sphere>
     </a-entity>
